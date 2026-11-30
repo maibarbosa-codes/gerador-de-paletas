@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Paletas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Gerador de Paletas</h1>
+    <p>Aperte <kbd>espaço</kbd> ou o botão para gerar novas cores. Clique numa cor para copiar o código.</p>
+  </header>
+
+  <!-- As 5 cores são criadas pelo JavaScript dentro desta <main> -->
+  <main id="paleta"></main>
+
+  <footer>
+    <button id="gerar">Gerar paleta</button>
+  </footer>
+
+  <!-- Aviso que aparece rapidinho quando você copia uma cor -->
+  <div id="aviso" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
